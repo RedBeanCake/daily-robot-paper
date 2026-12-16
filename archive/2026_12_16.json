@@ -1,0 +1,1246 @@
+{
+  "mode": "daily",
+  "generated_at": "2026-12-16T14:58:30.045324+08:00",
+  "model": "qwen3.7-plus",
+  "papers": [
+    {
+      "id": "2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "upvotes": 56,
+      "abstract": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2100c471b028f2e7176385",
+          "user": {
+            "_id": "67f8d3be1efce9e5cf4a3a76",
+            "avatarUrl": "https://cdn-avatars.huggingface.co/v1/production/uploads/67f8d3be1efce9e5cf4a3a76/zc52O6bxX9hBpaYRQxLHv.jpeg",
+            "isPro": false,
+            "fullname": "Yao Zhang",
+            "user": "Sofilyzia",
+            "type": "user",
+            "name": "Sofilyzia"
+          },
+          "name": "Yao Zhang",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-15T16:45:03.686Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e7176386",
+          "name": "Shijie Lian",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e7176387",
+          "name": "Bin Yu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e7176388",
+          "name": "Haishan Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e7176389",
+          "name": "Changti Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e717638a",
+          "name": "Hang Phung",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e717638b",
+          "name": "Zheng Hu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e717638c",
+          "name": "Kai Hu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e717638d",
+          "name": "Yichao Du",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e717638e",
+          "name": "Zhirui Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e717638f",
+          "name": "Zhaoyang Zeng",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e7176390",
+          "name": "Yu Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2100c471b028f2e7176391",
+          "name": "Kai Chen",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-14T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.22573"
+    },
+    {
+      "id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "upvotes": 45,
+      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2214685ee625b5b3551cbb",
+          "name": "Canyu Zhao",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cbc",
+          "name": "Xunzhi Xiang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cbd",
+          "name": "Zhu Yu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cbe",
+          "name": "Wenbo Hu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cbf",
+          "name": "Kunhao Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc0",
+          "name": "Hao Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc1",
+          "name": "Mingyu Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc2",
+          "name": "Weijie Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc3",
+          "name": "Hua Geng",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc4",
+          "name": "Duochao Shi",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc5",
+          "name": "Liyang Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc6",
+          "name": "Ying Shan",
+          "hidden": false
+        },
+        {
+          "_id": "6b2214685ee625b5b3551cc7",
+          "name": "Chunhua Shen",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-14T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.22951"
+    },
+    {
+      "id": "2612.11004",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "upvotes": 31,
+      "abstract": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b21f8bc5ee625b5b3551bf5",
+          "name": "Yijing Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bf6",
+          "name": "Shaojie Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bf7",
+          "name": "Kaipeng Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bf8",
+          "name": "Wenhui Tan",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bf9",
+          "name": "Ruoceng Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bfa",
+          "name": "Xin Cheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bfb",
+          "name": "Kaisi Guan",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bfc",
+          "name": "Pei Fu",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bfd",
+          "name": "Jian Luan",
+          "hidden": false
+        },
+        {
+          "_id": "6b21f8bc5ee625b5b3551bfe",
+          "name": "Ruihua Song",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.11004"
+    },
+    {
+      "id": "2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "upvotes": 26,
+      "abstract": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2152ae389bf411fa4c6444",
+          "name": "Tianle Niu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6445",
+          "name": "Junjie Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6446",
+          "name": "Yuhang Han",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6447",
+          "name": "Qinming Zhou",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6448",
+          "name": "Delin Mao",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6449",
+          "name": "Haocong He",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c644a",
+          "name": "Xi Fang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c644b",
+          "name": "Qingyan Wei",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c644c",
+          "name": "Duo Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c644d",
+          "name": "Kang An",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c644e",
+          "name": "Chenxu Du",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c644f",
+          "name": "Siheng Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6450",
+          "name": "Qibing Ren",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6451",
+          "name": "Weinan E",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6452",
+          "name": "Linfeng Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2152ae389bf411fa4c6453",
+          "name": "Linfeng Zhang",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-14T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.21257"
+    },
+    {
+      "id": "2612.24800",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "upvotes": 25,
+      "abstract": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side,  turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b220ea55ee625b5b3551c98",
+          "name": "Guangran Cheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551c99",
+          "name": "Youqing Fang",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551c9a",
+          "name": "Xincong Hu",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551c9b",
+          "name": "Lingkai Kong",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551c9c",
+          "name": "Xintian Shen",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551c9d",
+          "name": "Hanyu Sun",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551c9e",
+          "name": "Yanan Sun",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551c9f",
+          "name": "Yinhao Tang",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551ca0",
+          "name": "Yue Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551ca1",
+          "name": "Yicheng Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551ca2",
+          "name": "Lin Yang",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551ca3",
+          "name": "Zhuo Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b220ea55ee625b5b3551ca4",
+          "name": "Qi Zhang",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24800"
+    },
+    {
+      "id": "2612.13532",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "upvotes": 17,
+      "abstract": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code & Models): https://bl9cksheep.github.io/touch-in-the-loop/",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b18fddae7297d64182fa2a8",
+          "user": {
+            "_id": "6a75c2e1b5e005b44e6d42bb",
+            "avatarUrl": "/avatars/6a75c2e1b5e005b44e6d42bb.svg",
+            "isPro": false,
+            "fullname": "Moyang",
+            "user": "bl9cksheep",
+            "type": "user",
+            "name": "bl9cksheep"
+          },
+          "name": "Moyang Liu",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-10T13:00:45.714Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2a9",
+          "name": "Chen Gao",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2aa",
+          "name": "Yuhang Zheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2ab",
+          "name": "Yujie Zang",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2ac",
+          "name": "Qingda Hu",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2ad",
+          "name": "Yupeng Zheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2ae",
+          "name": "Yizhou Hong",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2af",
+          "name": "Zhiwei Yang",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2b0",
+          "name": "Shuicheng Yan",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2b1",
+          "name": "Si Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b18fddae7297d64182fa2b2",
+          "name": "Wenchao Ding",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-08T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.13532"
+    },
+    {
+      "id": "2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "upvotes": 12,
+      "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b221ecc5ee625b5b3551d06",
+          "name": "Yunsong Zhou",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d07",
+          "name": "Kailin Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d08",
+          "name": "Xiaosong Jia",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d09",
+          "name": "Xuekun Jiang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d0a",
+          "name": "Hangxu Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d0b",
+          "name": "Chaojian Shi",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d0c",
+          "name": "Kaipeng Fang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d0d",
+          "name": "Jinchuan Shi",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d0e",
+          "name": "Kaifeng Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d0f",
+          "name": "Yunzhe Pan",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d10",
+          "name": "Guanqi He",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d11",
+          "name": "Xinyu Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d12",
+          "name": "Letian Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d13",
+          "name": "Jianyu Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d14",
+          "name": "Lixin Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d15",
+          "name": "Hongyang Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d16",
+          "name": "Dong Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d17",
+          "name": "Lue Fan",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d18",
+          "name": "Lixin Yang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d19",
+          "name": "Hongzi Zhu",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d1a",
+          "name": "Minyi Guo",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d1b",
+          "name": "Cewu Lu",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d1c",
+          "name": "Junchi Yan",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d1d",
+          "name": "Yugang Jiang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d1e",
+          "name": "Zhaoxiang Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d1f",
+          "name": "Bin Zhao",
+          "hidden": false
+        },
+        {
+          "_id": "6b221ecc5ee625b5b3551d20",
+          "name": "Weinan Zhang",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24999"
+    },
+    {
+      "id": "2612.15996",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "upvotes": 9,
+      "abstract": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and π_{0.5} models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With π_{0.5}, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2219985ee625b5b3551cdc",
+          "name": "Sohyun An",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551cdd",
+          "name": "Jieyu Lin",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551cde",
+          "name": "Anxhelo Diko",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551cdf",
+          "name": "Ziyun Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce0",
+          "name": "Vikas Natesh",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce1",
+          "name": "Gianmarco Ottavi",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce2",
+          "name": "Ennio Salemi",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce3",
+          "name": "Cho-Jui Hsieh",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce4",
+          "name": "Yuchen Cui",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce5",
+          "name": "Chiao Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce6",
+          "name": "Barbara De Salvo",
+          "hidden": false
+        },
+        {
+          "_id": "6b2219985ee625b5b3551ce7",
+          "name": "Stefano Ambrogio",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-10T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.15996"
+    },
+    {
+      "id": "2612.20844",
+      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "upvotes": 8,
+      "abstract": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present Delta-Softmax Attention, equipping full attention with key-selective erasure via a thresholded cosine kernel. Its interference-free erasure capacity scales exponentially with dimension while co-aged persistent facts have zero decay. Page-aligned kernels and Survival-Time RoPE convert soft decay during parallel training into physical page removal at inference, unlocking 0.0 B/tok 3{:}1 hybrids and doubling the asymptotic log-slope of test-time compute scaling. Delta-Softmax solves 8times super-rank overwriting and removes outdated pages at zero perplexity gap in native pretraining. For frozen models, Zero-LoRA self-distillation and Reinforcement Learning for Selective Erasure (RLSE) adapt Qwen3.5-9B with 0.38% added parameters, outperforming full memory on LongBench v2 (54.87% vs.\\ 53.28% in 2048 MB) and compressing 262K-token state by 12.0times to 689 MB at 0.0 B/tok.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2167ac389bf411fa4c651c",
+          "name": "Ping Guo",
+          "hidden": false
+        },
+        {
+          "_id": "6b2167ac389bf411fa4c651d",
+          "name": "Tiantian Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2167ac389bf411fa4c651e",
+          "name": "Rui Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2167ac389bf411fa4c651f",
+          "name": "Xiaotian Song",
+          "hidden": false
+        },
+        {
+          "_id": "6b2167ac389bf411fa4c6520",
+          "name": "Xi Lin",
+          "hidden": false
+        },
+        {
+          "_id": "6b2167ac389bf411fa4c6521",
+          "name": "Mingxuan Yuan",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-13T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.20844"
+    },
+    {
+      "id": "2612.23625",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "upvotes": 6,
+      "abstract": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2232025ee625b5b3551dfe",
+          "name": "Zhongxiang Sun",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551dff",
+          "name": "Jiahao Zhao",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551e00",
+          "name": "Haolang Lu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551e01",
+          "name": "Jiayuan Ding",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551e02",
+          "name": "Qi Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551e03",
+          "name": "Liang Pang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551e04",
+          "name": "Kun Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551e05",
+          "name": "Jun Xu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2232025ee625b5b3551e06",
+          "name": "Ji-Rong Wen",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.23625"
+    },
+    {
+      "id": "2612.21700",
+      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+      "upvotes": 5,
+      "abstract": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect dispersed knowledge. Generating such reports presents two challenges: organizing this dispersed knowledge and recovering fine-grained visual evidence, such as boardwork and example explanations. To address these challenges, we introduce Educational Video Agent (EVA), a multimodal deep research framework with two complementary agents. The Memorizer dynamically synthesizes concepts, derivations, and examples scattered across videos into a source-linked hierarchy that serves as both a knowledge memory and an evolving report outline. Guided by this memory, the Researcher generates the report while selectively revisiting original video segments and frames to recover fine-grained visual evidence missing from the memory. To evaluate this task, we introduce Video2ReportBench, comprising 240 educational video collections with independently constructed, source-localized knowledge references and exam questions. On Video2ReportBench, EVA achieves 100.0%, 90.9%, and 73.1% overall preference over adapted STORM, AutoSurvey, and WebWeaver, respectively. Shared memory boosts knowledge coverage by +6.18 percentage points, and up to +10.36 pp on highly complementary collections, while transferring across writer models. Just-intime source inspection and visual presentation earn 64.6% and 93.9% preference over their respective ablations. Across 14 model readers, reports generated with memory improve average exam accuracy by 7.14 percentage points over reports generated without memory.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b221dd45ee625b5b3551cf0",
+          "name": "Zhengyang Liang",
+          "hidden": false
+        },
+        {
+          "_id": "6b221dd45ee625b5b3551cf1",
+          "name": "Ming Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b221dd45ee625b5b3551cf2",
+          "name": "Kun Zhu",
+          "hidden": false
+        },
+        {
+          "_id": "6b221dd45ee625b5b3551cf3",
+          "name": "Lizi Liao",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-14T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.21700"
+    },
+    {
+      "id": "2612.24835",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "upvotes": 5,
+      "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b220bdd5ee625b5b3551c8a",
+          "name": "Pingxin Ku",
+          "hidden": false
+        },
+        {
+          "_id": "6b220bdd5ee625b5b3551c8b",
+          "name": "Runze Lv",
+          "hidden": false
+        },
+        {
+          "_id": "6b220bdd5ee625b5b3551c8c",
+          "name": "Siyuan Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b220bdd5ee625b5b3551c8d",
+          "name": "Jiahong Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b220bdd5ee625b5b3551c8e",
+          "name": "Irvine Lu",
+          "hidden": false
+        },
+        {
+          "_id": "6b220bdd5ee625b5b3551c8f",
+          "name": "Xinlei Yi",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24835"
+    },
+    {
+      "id": "2612.24271",
+      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+      "upvotes": 3,
+      "abstract": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment. DRAWAM uses learnable action queries to predict latent action targets provided by a pretrained Unified Latent Action Model (UniLAM). UniLAM integrates semantic and geometric transitions into a single latent action space for alignment, providing the policy with comprehensive and robust dynamic guidance. Experiments show that DRAWAM achieves strong in-distribution performance on the standard LIBERO benchmark and robust zero-shot OOD generalization on LIBERO-Plus and real-world robot deployments. In particular, DRAWAM attains an 83.7% average success rate on LIBERO-Plus, improving over the Fast-WAM-Joint baseline by 9.7%. Code will be released.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2234525ee625b5b3551e30",
+          "name": "Zhihao Xie",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e31",
+          "name": "Yuanhao Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e32",
+          "name": "Jingxin Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e33",
+          "name": "Yuxin Cheng",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e34",
+          "name": "Ziyang Ye",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e35",
+          "name": "Haobo Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e36",
+          "name": "Yanzhe Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e37",
+          "name": "Boyao Han",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e38",
+          "name": "Evelyn Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e39",
+          "name": "Junchao Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e3a",
+          "name": "Junfeng Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e3b",
+          "name": "Xinting Hu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2234525ee625b5b3551e3c",
+          "name": "Li Jiang",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24271"
+    },
+    {
+      "id": "2612.24780",
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "upvotes": 3,
+      "abstract": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2221eb5ee625b5b3551d3c",
+          "name": "Fanfan Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d3d",
+          "name": "Youyang Yin",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d3e",
+          "name": "Mingxin Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d3f",
+          "name": "Jinyue Chen",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d40",
+          "name": "Xin Zhao",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d41",
+          "name": "Kangheng Lin",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d42",
+          "name": "Yichen Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d43",
+          "name": "Zefeng Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d44",
+          "name": "Shuaiyi Nie",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d45",
+          "name": "Zhenyu Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2221eb5ee625b5b3551d46",
+          "name": "YY",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24780"
+    },
+    {
+      "id": "2612.21000",
+      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "upvotes": 3,
+      "abstract": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the interaction region (hand and object locations and appearances), interaction state (binary hand opening), and interaction relation (pairwise relative positions and their temporal changes). Each token group is trained with a dedicated auxiliary head using labels generated automatically from paired recordings, requiring no manual annotation. Conditioned on these global tokens together with progress-aligned local demonstration frames, the world model predicts robot dynamics and decodes closed-loop actions. To encourage reliance on cross-embodiment prompts, we use a progressive training schedule that transitions from robot to human prompts, masks the demonstrator's hand, up-weights contact regions, and swaps demonstrations across target locations, so deployment requires only a single human RGB video. Main training uses approximately 4.4K paired human-robot videos with no extra robot trajectories. After shared platform-specific post-training, I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos; removing interaction supervision lowers success by 18.4 points, with larger drops as paired data shrinks. On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b216486389bf411fa4c650a",
+          "user": {
+            "_id": "6aa0aa24df655284557dc2b9",
+            "avatarUrl": "/avatars/6aa0aa24df655284557dc2b9.svg",
+            "isPro": false,
+            "fullname": "Wenzhen Li",
+            "user": "wenqqqq",
+            "type": "user",
+            "name": "wenqqqq"
+          },
+          "name": "Wenzhen Li",
+          "status": "claimed_verified",
+          "statusLastChangedAt": "2026-12-15T16:45:04.041Z",
+          "hidden": false
+        },
+        {
+          "_id": "6b216486389bf411fa4c650b",
+          "name": "Haojian Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b216486389bf411fa4c650c",
+          "name": "Chenxu Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b216486389bf411fa4c650d",
+          "name": "Xiaofang Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b216486389bf411fa4c650e",
+          "name": "Pingrui Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b216486389bf411fa4c650f",
+          "name": "Yanrui Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b216486389bf411fa4c6510",
+          "name": "Li Zhang",
+          "hidden": false
+        },
+        {
+          "_id": "6b216486389bf411fa4c6511",
+          "name": "Dongfu Yin",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-13T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.21000"
+    },
+    {
+      "id": "2612.24370",
+      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+      "upvotes": 2,
+      "abstract": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within this loop, we introduce two self-consistency principles: next-hop prediction aligns the predicted state with the next observation-updated state, while multi-hop invariance encourages direct and composed forecasts from the same initial state to agree at the same future time. To evaluate transient forecasting, we establish a benchmark using data from the Zwicky Transient Facility. Across four benchmark tasks, AstroWM achieves superior performance in comparisons involving 21 baselines. Further evaluation shows more stable and consistent latent evolution as the prediction interval increases.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b221e4a5ee625b5b3551cfc",
+          "name": "Jingyi Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b221e4a5ee625b5b3551cfd",
+          "name": "Ge-Peng Ji",
+          "hidden": false
+        },
+        {
+          "_id": "6b221e4a5ee625b5b3551cfe",
+          "name": "Yulian Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b221e4a5ee625b5b3551cff",
+          "name": "Chong-Chong He",
+          "hidden": false
+        },
+        {
+          "_id": "6b221e4a5ee625b5b3551d00",
+          "name": "Salman Khan",
+          "hidden": false
+        },
+        {
+          "_id": "6b221e4a5ee625b5b3551d01",
+          "name": "Fahad Shahbaz Khan",
+          "hidden": false
+        },
+        {
+          "_id": "6b221e4a5ee625b5b3551d02",
+          "name": "Rao Muhammad Anwer",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-14T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24370"
+    },
+    {
+      "id": "2612.24932",
+      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+      "upvotes": 2,
+      "abstract": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout restates supporting facts; each generated token forms the next 1-3-gram address before decoder layer 2, pulling stored continuations into the residual stream. We formalize the discounted least-squares write family, the budget's cross-row competition Jacobian, Bucket-Delta as bucket-local linear delta-attention, and a frozen expert-code fallback via binary cosine equivalence and a bivariate-normal surrogate. On frozen Qwen3-8B across 3,095 unseen questions, Mean-Slot answers 499/1,307 memory questions vs. 21 closed-book and 916 full-context (53.4% of full-context memory gain), outperforming direct readout by 17.5 pp and full context on two-hop bAbI QA2 (66.7% vs. 40.0%), with unwritten-text drift within check lines overall (0.0037 nats/token, 2.16% flips). Frozen-checkpoint diagnostics reveal a single-write vs. 16-round overwrite trade-off (Bucket-Delta 95.8% vs. Mean-Slot 25.0%) and isolate the three-condition failure boundary on natural text (HotpotQA, LoCoMo, 35,000-write chain). On Qwen3.8-Flash-Next's native table, the loop lifts memory answers from 38 closed-book to 135/1,307 (9.1% of the 1,065 net full-context gain from 38 to 1,103), with weaker 2%-step writes, above-line drift (0.0211 / 5.89%), and replicated HotpotQA derailment (38 -> 29/97).",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2220435ee625b5b3551d38",
+          "name": "Hao Wu",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24932"
+    },
+    {
+      "id": "2612.24195",
+      "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+      "upvotes": 1,
+      "abstract": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We present UniBody, a unified, single-decoder design that discards the separate hand decoder and heuristic fusion, feeding tokens from one body crop and two low-resolution hand crops directly into the body decoder. UniBody is distilled from Fast SAM~3D~Body on unlabeled images and reads around a third of the vision tokens, while outperforming or matching its teacher within a small pre-defined margin on all metrics and benchmarks. We demonstrate that single-decoder unification enables aggressive token reductions: UniBody runs 1.8times faster than Fast SAM~3D~Body for one person and 3.1times for 16 (8.9times and 7.5times faster than SAM~3D~Body). It also needs 2.3times less GPU energy per frame than its teacher for one person and 3.3times for 16, exceeding the corresponding speedups, and it processes four people for about the energy that its teacher spends on one. No baseline we evaluate is both more energy-efficient and more accurate.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b222e335ee625b5b3551deb",
+          "name": "Dara Varam",
+          "hidden": false
+        },
+        {
+          "_id": "6b222e335ee625b5b3551dec",
+          "name": "Taraneh Aminosharieh Najafi",
+          "hidden": false
+        },
+        {
+          "_id": "6b222e335ee625b5b3551ded",
+          "name": "David Atienza",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-15T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.24195"
+    },
+    {
+      "id": "2612.12933",
+      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "upvotes": 1,
+      "abstract": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows across heads, and rescales each head's output projection to match the initial variance of uniform attention. On a 5B-parameter MoE activating 8 of 512 routed experts per token, our initialization reaches the 20k-step validation loss of standard, local-convolution, and auxiliary-loss baselines using 39%, 26%, and 18% fewer tokens, respectively. It also activates attention across all layers and keeps shallow experts actively learning without altering the model architecture or training objective. This approach is motivated by our finding that in bias-free rotary attention, purely positional scoring starts at a zero-gradient saddle point that deeper layers escape first. Once deeper layers monopolize local context, earlier attention layers stay idle and pass only single-token inputs to shallow experts, starving them of learnable signal.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b1a5d819d5f262421e7c848",
+          "name": "Jiang Wu",
+          "hidden": false
+        },
+        {
+          "_id": "6b1a5d819d5f262421e7c849",
+          "name": "Yutong Song",
+          "hidden": false
+        },
+        {
+          "_id": "6b1a5d819d5f262421e7c84a",
+          "name": "Hongbo Wang",
+          "hidden": false
+        },
+        {
+          "_id": "6b1a5d819d5f262421e7c84b",
+          "name": "Guanghe Cao",
+          "hidden": false
+        },
+        {
+          "_id": "6b1a5d819d5f262421e7c84c",
+          "name": "Jeff Lei Liang",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-08T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.12933"
+    },
+    {
+      "id": "2612.07945",
+      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+      "upvotes": 0,
+      "abstract": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in [0,1]. To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels' color contributions, providing layer-like control without changing geometry. We adapt HKTex's optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.",
+      "abstract_source": "huggingface",
+      "authors": [
+        {
+          "_id": "6b2171be389bf411fa4c6551",
+          "name": "Heyuan Li",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6552",
+          "name": "Xiaoning Huang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6553",
+          "name": "Shujian Yu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6554",
+          "name": "Fan Yang",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6555",
+          "name": "Xiao Cao",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6556",
+          "name": "Haolin Liu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6557",
+          "name": "Chunchao Guo",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6558",
+          "name": "Yuda Qiu",
+          "hidden": false
+        },
+        {
+          "_id": "6b2171be389bf411fa4c6559",
+          "name": "Xiaoguang Han",
+          "hidden": false
+        }
+      ],
+      "published": "2026-12-04T00:00:00.000Z",
+      "paper_url": "https://arxiv.org/abs/2612.07945"
+    }
+  ],
+  "hf_rendered_content": "<details open>\n<summary><b>🤗 Hugging Face 今日论文</b></summary>\n<h3>1. 360°-JEPA: Latent Prediction Is All You Need（360°-JEPA：仅凭潜在预测即可）</h3>\n<p><b>社区热度：</b> 👍 56 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.22573\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.22573\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>普通的预训练视觉编码器能否仅通过潜在预测掌握360度全景几何？在球面上，3D相机旋转既不会遮挡表面，也不依赖于场景深度：每个观察方向在2D等距柱状投影网格上经历非线性变形的同时，都保留了其物理特性。利用这种精确的光线对应关系，360°-JEPA通过一个极其简单的目标将未修改的视觉编码器适应到无标签全景图——预测对齐物理射线上的动量教师表示，实例化为连续嵌入或学习到的原型分布。在8.5万张全景图上进行一次遍历仅需1.5个GPU小时，不改变部署推理成本，同时将极地语义保留率提高了一倍多，并在DINOv3-L上将深度准确率提高了10个百分点以上。将目标形式与坐标传输解耦表明，预测旋转帧中已经可见的光线通过直接抑制投影引起的特征漂移驱动了大部分增益。在没有任务先验或架构定制的情况下，相同的配方在16个不同的预训练主干网络中的15个上改善了旋转分割——甚至升级了任务蒸馏的全景编码器——同时在从2100万到67亿参数的六个DINOv3容量上单调扩展，达到54.98的直立和54.49的旋转mIoU，几乎消除了方向差距。最后，我们引入了360RepBench，由我们的3万对PanoEnhance-10K数据集提供支持，在14个感知、几何和恢复轨道上评估冻结表示。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>利用潜在预测使预训练视觉编码器适应无标签的360度全景图，以掌握全景几何。</p>\n<p><b>核心亮点：</b>提出360°-JEPA，通过预测对齐物理射线上的动量教师表示适应无标签全景图；训练高效（8.5万张图仅需1.5 GPU小时）；显著提升极地语义保留和深度准确率；在15/16个预训练主干上提升旋转分割，且随模型参数规模单调扩展；引入360RepBench和PanoEnhance-10K数据集。</p>\n<p><b>分析与局限：</b>摘要表明该方法无需任务先验或架构定制即可有效提升多种预训练模型的全景几何理解，且计算成本低。局限性方面，摘要未提供具体的局限性分析。</p>\n<p><b>领域归类：</b>计算机视觉 / 全景图像处理</p>\n<hr>\n\n<h3>2. Just-in-Time Worlds: An Agentic World Model That Grows Where You Go（即时世界：一个随你而长的智能体世界模型）</h3>\n<p><b>社区热度：</b> 👍 45 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.22951\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.22951\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user&#x27;s camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>我们的目标是构建一个不是预先编写，而是随着用户移动而不断生长的世界。这样一个即时世界必须在用户到达之前创建新区域，响应交互，并在当前视野之外持续演化。视频模型能生成逼真的细节，但不保留显式的世界状态来保存这些变化，而编码智能体可以构建和更新显式世界，但无法在实际中实时建模每个表面和运动。结合两者需要一个接口，使智能体能够足够快地构建以领先于用户，并且视频模型可以从中学习，然而现有的代理（如粗糙网格）在线构建缓慢且与真实视频配对训练成本高昂。我们的关键见解是，智能体只需指定对象级的空间意图，将详细的几何、外观和运动留给视频先验。基于这一见解，我们提出了JiT-World，一个通过2D边界框连接编码智能体和流式视频模型的智能体世界模型。智能体按需构建3D边界框和NPC程序，世界引擎执行它们并在用户相机下将边界框投影为2D。视频模型根据这些2D边界框以及通过相机位姿检索的过去片段生成每个视频片段。因为2D边界框可以从野外视频中追踪，视频模型无需昂贵的3D注释或场景重建即可学习这一点。实验表明，JiT-World将按需世界构建、持久的用户和NPC交互以及视线外动态带入一个可连续探索的世界中，这是单独的视频模型或编码智能体都无法实现的。通过将世界构建和行为委托给编码智能体，将视觉实现委托给视频模型，JiT-World可以直接受益于两者的未来进展，更强大的智能体构建更丰富和更具交互性的世界，更强大的视频模型使其渲染更逼真。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>构建一个能够根据用户移动实时生成、响应交互并持续演化的即时世界模型。</p>\n<p><b>核心亮点：</b>提出JiT-World，通过2D边界框连接编码智能体和流式视频模型；智能体指定对象级空间意图，视频模型负责详细几何、外观和运动；无需昂贵的3D注释或场景重建即可训练视频模型；实现了按需世界构建、持久交互和视线外动态的统一。</p>\n<p><b>分析与局限：</b>摘要表明该方法有效结合了编码智能体的逻辑构建能力和视频模型的视觉渲染能力，解决了单独使用两者的局限。局限性方面，摘要未提供具体的局限性分析或失败案例。</p>\n<p><b>领域归类：</b>计算机视觉 / 世界模型与生成式AI</p>\n<hr>\n\n<h3>3. AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue（AV-DuplexBench：全双工音视频对话中交互动态的基准测试）</h3>\n<p><b>社区热度：</b> 👍 31 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.11004\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.11004\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>现实环境中的自然人机交互本质上是音视频且全双工的：无论说话还是沉默，助手都必须持续整合传入的音频和视频流，以确定何时改变其行为以及何时保持其行为。然而，现有的基准测试仅捕获了部分交互动态，并且缺乏对跨助手状态和提示模态的行为改变与保持的统一评估。为了弥补这一差距，我们引入了AV-DuplexBench，一个用于全双工音视频交互的统一基准。AV-DuplexBench沿着三个正交维度组织交互：助手状态（说话与沉默）、提示模态（音频与视觉）和预期行为（改变与保持），形成一个2x2x2的分类法。这八种组合进一步实例化为845个精选音视频片段中的九个交互任务。在这些任务中，我们的基准采用特定任务的指标来评估助手是否适当地改变或保持其行为，并通过调和平均值将成对的改变和保持性能聚合成一个整体交互分数。对现有实时音视频交互系统的全面评估揭示了巨大的性能差距：当前模型难以将交互决策建立在连续的视觉流上，尤其是在它们说话时，并且无法在及时的行为改变与稳健的行为保持之间取得平衡。我们希望AV-DuplexBench能促进更自然、更强大的全双工音视频交互助手的开发。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>建立一个统一的基准测试（AV-DuplexBench），用于评估全双工音视频交互中助手的行为改变与保持动态。</p>\n<p><b>核心亮点：</b>提出AV-DuplexBench，包含2x2x2分类法（助手状态、提示模态、预期行为）；包含9个交互任务和845个精选音视频片段；采用特定任务指标和调和平均值计算整体交互分数；揭示了现有模型在连续视觉流中决策及平衡行为改变与保持方面的显著性能差距。</p>\n<p><b>分析与局限：</b>摘要表明该基准全面评估了全双工音视频交互，并指出了当前模型在视觉流决策及行为平衡上的不足。局限性方面，摘要未提供该基准自身的局限性，仅指出了被评估模型的局限。</p>\n<p><b>领域归类：</b>人机交互 / 多模态对话系统</p>\n<hr>\n\n<h3>4. InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry（InnovatorVL-v2：用于科学发现与工业的多模态大语言模型）</h3>\n<p><b>社区热度：</b> 👍 26 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.21257\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.21257\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix&#x27;s model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>我们介绍了InnovatorVL-v2，这是一个基于Qwen3.5-9B-Base构建的密集型90亿参数多模态模型，通过以系统整理公共多模态语料库为中心的训练管道，增强了通用和科学理解能力。该训练管道结合了数据选择、指令合成、混合优化和词元级信用分配。递归自我改进指导持续预训练的数据评分和保留范围搜索。对于监督微调，失败引导的合成指令为从开发集错误中识别出的问题类型创建基于证据的指令。接受的综合示例与原始指令结合，然后使用相同的整理程序进行联合选择。然后，基于排名的混合优化调整MergeMix的模型合并代理，使用基准内排名为保留数据选择比例。对于强化学习，我们引入了视觉证据校准强化学习（VEC-RL），它应用结果条件视觉信用（OVC）将序列级优势重新分配到词元上。在22个基准测试中，InnovatorVL-v2在通用、科学和空间理解方面分别取得了80.18、59.71和61.56的平均分，在每个类别中均领先于所有比较的基线。相对于Qwen3.5-9B，InnovatorVL-v2将通用和科学平均值分别提高了3.32和17.70分，并在22个基准测试中的21个上超越了它。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>开发一个增强通用和科学理解能力的90亿参数多模态大语言模型（InnovatorVL-v2）。</p>\n<p><b>核心亮点：</b>提出InnovatorVL-v2（90亿参数），采用系统化的数据整理训练管道；引入递归自我改进、失败引导的合成指令、基于排名的混合优化；提出视觉证据校准强化学习（VEC-RL）和结果条件视觉信用（OVC）；在22个基准测试中全面领先，科学理解平均分提升17.70分。</p>\n<p><b>分析与局限：</b>摘要表明该模型通过复杂的训练管道（数据选择、指令合成、混合优化、强化学习）显著提升了通用和科学理解能力。局限性方面，摘要未提供模型的具体局限性或失败案例分析。</p>\n<p><b>领域归类：</b>自然语言处理 / 多模态大语言模型</p>\n<hr>\n\n<h3>5. Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation（Sage Evolve：由黑盒动态观察驱动的自进化框架）</h3>\n<p><b>社区热度：</b> 👍 25 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24800\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24800\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side,  turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>维持自进化的后训练与其说取决于训练执行，不如说取决于评估是否能持续暴露真实的能力差距，因为静态的、暴露的基准测试很快就会饱和并诱发过度拟合或规则博弈。我们提出了1.0，一个建立在双循环架构上的开源框架，将模型优化与动态能力观察配对。虽然观察持续引导训练优先级，但其评估组件Sage Atlas独立于训练反馈进行演化，以防止泄漏和博弈。具体而言，Sage Atlas将评估从固定测试转向动态题库，从单一基准转向能力矩阵，从白盒暴露转向黑盒隔离，并由因果一致性检查、固定锚点和版本化归档提供支持。在执行方面，通过实验树记忆、严格的数据门控和跨轮技能蒸馏将诊断转化为迭代更新。应用于一个350亿参数的MoE模型（30亿活跃参数），Sage-Evolve-35B-A3B超越了多代基线，其收益强烈转移到公共基准测试上——在RULER 128K上达到97.8，在MRCR v2 256K上达到95.8，在IFBench上达到84.2。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出一个自进化后训练框架，通过动态能力观察持续暴露真实能力差距，以避免静态基准测试导致的过拟合或规则博弈。</p>\n<p><b>核心亮点：</b>提出双循环架构的开源框架；评估组件Sage Atlas独立演化，采用动态题库、能力矩阵和黑盒隔离防止泄漏和博弈；执行端通过实验树记忆、数据门控和跨轮技能蒸馏进行迭代更新；在350亿参数MoE模型上应用，在RULER 128K、MRCR v2 256K和IFBench等公共基准上取得显著成绩。</p>\n<p><b>分析与局限：</b>摘要表明该框架通过动态评估和黑盒隔离有效解决了静态基准测试带来的过拟合和博弈问题，并在大参数MoE模型上验证了有效性。局限性方面，摘要未提供框架本身的局限性分析。</p>\n<p><b>领域归类：</b>自然语言处理 / 模型训练与优化</p>\n<hr>\n\n<h3>6. Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation（触觉闭环：用于丰富接触操作的层次化视觉-触觉世界动作模型）</h3>\n<p><b>社区热度：</b> 👍 17 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.13532\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.13532\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code &amp; Models): https://bl9cksheep.github.io/touch-in-the-loop/</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>我们引入了TouchAtlas，这是一个大规模的视觉-触觉-语言-动作数据集，包含跨105个任务和26种接触行为的32,081条多模态轨迹，捕捉了多样的任务内策略、不同任务约束下共享的接触行为，以及涵盖成功、恢复、部分成功和失败的结果。我们进一步提出了TouchCompass，这是一种层次化的视觉-触觉世界动作建模范式，在执行和预测两个层面上闭合了触觉反馈环路。具体而言，触觉在三个时间尺度上被整合。一个慢速的视觉-触觉世界动作模型联合预测未来的视觉观察、触觉信号和动作。一个快速模块利用实时触觉校正当前动作。一个中间模块将实时触觉及其产生的校正聚合成一个交互状态，以调节下一个块的持续去噪过程。在真实世界实验中，TouchCompass实现了73.75的平均任务得分，比最强基线高出23分，而在TouchAtlas上的额外预训练进一步将其提升至79.75。实验表明了对接触扰动的鲁棒性，以及对未见物体和初始位置的泛化能力。项目主页（数据、代码和模型）：https://bl9cksheep.github.io/touch-in-the-loop/</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出一个大规模视觉-触觉-语言-动作数据集（TouchAtlas），并提出一种在执行和预测层面闭合触觉反馈环路的层次化视觉-触觉世界动作建模范式（TouchCompass），用于丰富接触操作。</p>\n<p><b>核心亮点：</b>1. 构建了包含32,081条轨迹、跨105个任务和26种接触行为的大规模多模态数据集TouchAtlas。2. 提出TouchCompass范式，在三个时间尺度上整合触觉（慢速预测、快速校正、中间交互状态调节）。3. 真实世界实验中平均任务得分达73.75（比基线高23分），预训练后达79.75，并展现出对接触扰动的鲁棒性及对未见物体和初始位置的泛化能力。</p>\n<p><b>分析与局限：</b>摘要表明该方法通过多时间尺度的触觉整合有效提升了接触丰富操作的性能和鲁棒性。局限性方面，摘要未提供关于计算开销、具体失败案例分析或长期稳定性的详细信息。</p>\n<p><b>领域归类：</b>机器人学/具身智能/多模态学习</p>\n<hr>\n\n<h3>7. Hierarchical Policy Learning for Dexterous Manipulation: Status and Future（灵巧操作的层次化策略学习：现状与未来）</h3>\n<p><b>社区热度：</b> 👍 12 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24999\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24999\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>以人手为模型的多指灵巧手可以直接重用为人类手设计的工具和操作策略，因此无论是安装在人形机器人上还是机械臂上，都被视为通用具身操作的关键末端执行器。近年来，基于仿真的强化学习、模仿学习以及视觉-语言-动作（VLA）模型和世界动作模型（WAM）等基础模型各自推动了灵巧操作的发展；然而，这些工作作用于系统的不同层面，且现有综述很少从系统角度对它们进行考察。本综述将灵巧操作系统划分为用于任务决策的System 2、用于运动生成的System 1和用于接触执行的System 0。我们回顾了每一层的代表性方法以及连接相邻层的接口，然后考察了任务注释、运动轨迹和接触数据如何支持每一层的训练。在此基础上，我们提出了三个观点：灵巧操作系统应按责任和反馈环路结构进行分层，System 1和System 0由交互-反馈环路分隔，System 2和System 1由责任分隔；灵巧操作的能力瓶颈正从上层任务理解向下层接触执行转移；接触数据将成为制约进一步进展的关键资源。最后，我们讨论了可重用接触执行层的构建以及相应的数据和评估基础设施，旨在为未来研究提供参考。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>从系统视角对灵巧操作领域的现有方法（包括强化学习、模仿学习和基础模型）进行综述，将其划分为System 2（任务决策）、System 1（运动生成）和System 0（接触执行）三个层次，并探讨各层的方法、接口、数据支持及未来发展方向。</p>\n<p><b>核心亮点：</b>1. 提出将灵巧操作系统按责任和反馈环路结构划分为System 2、System 1和System 0三个层次。2. 指出灵巧操作的能力瓶颈正从上层任务理解向下层接触执行转移。3. 强调接触数据将成为制约灵巧操作进一步进展的关键资源，并讨论了可重用接触执行层及相应基础设施的构建。</p>\n<p><b>分析与局限：</b>摘要提供了一个清晰的层次化系统视角来梳理灵巧操作领域的进展，并准确指出了当前能力瓶颈的转移趋势和数据瓶颈。局限性方面，摘要未提供具体的实验数据或定量评估结果，也未详细说明解决接触数据稀缺的具体技术细节。</p>\n<p><b>领域归类：</b>机器人学/具身智能/综述</p>\n<hr>\n\n<h3>8. Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models（Edge-Expert VLA：视觉-语言-动作模型的高效多视角整合）</h3>\n<p><b>社区热度：</b> 👍 9 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.15996\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.15996\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose Edge-Expert VLA (EE-VLA), an efficient and scalable framework that preserves the host VLA&#x27;s original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA&#x27;s vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and π_{0.5} models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With π_{0.5}, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>视觉-语言-动作（VLA）模型受益于互补的相机视角，这些视角可缓解机器人操作中的遮挡和有限可见性问题。然而，传统的多视角处理增加了视觉编码成本，并将大量视觉标记引入大型视觉-语言模型（VLM）中，从而大幅增加了训练和推理期间的计算量。我们提出了Edge-Expert VLA（EE-VLA），这是一种高效且可扩展的框架，它保留了宿主VLA原始的视觉-语言路径，同时为额外的相机分配轻量级视觉专家。每个专家提取一个紧凑的单一标记，直接调节动作生成，在绕过大型VLM的同时降低了视觉编码和动作端的成本。这些解耦的专家可以与宿主VLA的视觉-语言处理并行运行，或者部署在各自相机附近以进一步降低中心计算负载。在使用GR00T N1.7和π_{0.5}模型的三个操作基准上，EE-VLA实现了与传统全多视角处理相当或更优的性能。在RoboCasa-GR1-Tabletop-Tasks上，使用GR00T N1.7的五相机EE-VLA实现了66.3%的成功率，而传统处理为66.1%，单相机基线为51.2%。使用π_{0.5}时，EE-VLA实现了59.2%，而传统处理为45.2%。从单相机扩展到五相机时，EE-VLA的推理FLOPs仅增加了25.0%，而传统方法增加了214.5%，同时还降低了训练成本和推理延迟。进一步的分析揭示了互补视角如何提高对相机干扰的鲁棒性和策略学习效率，并表征了各个视角对动作预测的贡献。总体而言，EE-VLA提供了一种可扩展的方法，在大幅减少计算开销的情况下利用VLA模型中的多视角感知。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出一种高效且可扩展的多视角整合框架（EE-VLA），通过为额外相机分配轻量级视觉专家来降低视觉编码和计算成本，同时保持或提升VLA模型在机器人操作中的性能。</p>\n<p><b>核心亮点：</b>1. 提出EE-VLA框架，利用轻量级视觉专家提取紧凑标记，绕过大型VLM，降低视觉编码和动作端成本。2. 在多个基准测试中性能媲美或超越传统多视角处理（如RoboCasa中GR00T N1.7成功率66.3%，π_{0.5}成功率59.2%）。3. 显著降低计算开销，从1个相机扩展到5个相机时推理FLOPs仅增加25.0%（传统方法为214.5%），并降低了训练成本和推理延迟。</p>\n<p><b>分析与局限：</b>摘要表明EE-VLA通过解耦视觉专家有效解决了多视角VLA模型计算成本过高的问题，并在性能和效率上取得了良好的平衡。局限性方面，摘要未提供关于专家网络具体架构细节及极端遮挡环境下的具体表现限制。</p>\n<p><b>领域归类：</b>机器人学/具身智能/计算机视觉</p>\n<hr>\n\n<h3>9. Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling（Delta-Softmax注意力：具有键选择性擦除和恒定内存扩展的无界召回）</h3>\n<p><b>社区热度：</b> 👍 8 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.20844\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.20844\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present Delta-Softmax Attention, equipping full attention with key-selective erasure via a thresholded cosine kernel. Its interference-free erasure capacity scales exponentially with dimension while co-aged persistent facts have zero decay. Page-aligned kernels and Survival-Time RoPE convert soft decay during parallel training into physical page removal at inference, unlocking 0.0 B/tok 3{:}1 hybrids and doubling the asymptotic log-slope of test-time compute scaling. Delta-Softmax solves 8times super-rank overwriting and removes outdated pages at zero perplexity gap in native pretraining. For frozen models, Zero-LoRA self-distillation and Reinforcement Learning for Selective Erasure (RLSE) adapt Qwen3.5-9B with 0.38% added parameters, outperforming full memory on LongBench v2 (54.87% vs.\\ 53.28% in 2048 MB) and compressing 262K-token state by 12.0times to 689 MB at 0.0 B/tok.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>长上下文推理必须保持持久事实的可访问性，同时丢弃被覆盖的状态和已关闭的草稿。然而，仅追加的注意力使内存线性增长，固定大小的循环遇到严格的秩上限，而衰减注意力变体削弱了持久事实。我们提出了Delta-Softmax注意力，通过阈值余弦核为全注意力配备键选择性擦除功能。其无干扰的擦除能力随维度呈指数级扩展，而共同老化的持久事实具有零衰减。页面对齐的核和生存时间RoPE将并行训练期间的软衰减转化为推理时的物理页面移除，解锁了0.0 B/tok的3:1混合模型，并使测试时计算扩展的渐近对数斜率翻倍。Delta-Softmax解决了8倍的超秩覆盖问题，并在原生预训练中以零困惑度差距移除了过时的页面。对于冻结模型，Zero-LoRA自蒸馏和选择性擦除强化学习（RLSE）使Qwen3.5-9B适应了仅增加0.38%的参数，在LongBench v2上超越了全内存表现（2048 MB下为54.87%对53.28%），并在0.0 B/tok下将262K标记状态压缩了12.0倍至689 MB。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>提出Delta-Softmax注意力机制，通过键选择性擦除解决长上下文推理中内存线性增长、固定大小循环秩上限以及衰减注意力削弱持久事实的问题，实现无界召回和恒定内存扩展。</p>\n<p><b>核心亮点：</b>1. 提出Delta-Softmax注意力，利用阈值余弦核实现键选择性擦除，无干扰擦除能力随维度指数扩展，持久事实零衰减。2. 结合页面对齐核和生存时间RoPE，将训练时的软衰减转化为推理时的物理页面移除，解决8倍超秩覆盖，实现零困惑度差距。3. 在冻结模型（Qwen3.5-9B）上，仅增加0.38%参数，在LongBench v2上超越全内存（54.87%对53.28%），并将262K标记状态压缩12.0倍至689 MB。</p>\n<p><b>分析与局限：</b>摘要表明该机制在长上下文处理中有效平衡了持久事实保留与过时信息擦除，显著降低了内存占用并提升了基准测试性能。局限性方面，摘要未提供关于物理页面移除带来的推理延迟开销及在非文本模态中的泛化能力。</p>\n<p><b>领域归类：</b>自然语言处理/大语言模型/注意力机制</p>\n<hr>\n\n<h3>10. Finding scientific opportunities for artificial intelligence（寻找人工智能的科学机遇）</h3>\n<p><b>社区热度：</b> 👍 6 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.23625\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.23625\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>人工智能（AI）主要通过解决预定义的任务来推动科学发展，然而识别AI在哪些领域可以进一步推动科学知识仍然具有挑战性。我们开发了AI Science Navigator来识别科学文献中的研究机遇。在24个领域的24,349条问题记录中，大多数研究计划优先考虑建立学习和验证的条件。在满足我们的AI准备标准且AI进展有限的5,261条记录中，当考虑所有科学方法时，47.2%的记录显示出实质性进展。大多数由文献支持的AI提案解决了特定的科学子目标。由AI Science Navigator收集的任务特定证据提高了模型生成的研究计划的评分。对其候选列表中选出的四个问题进行的研究产生了可衡量的性能提升。我们的方法使科学目标选择成为AI驱动发现中一个系统的、基于证据的步骤。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>开发AI Science Navigator工具，通过分析科学文献来识别AI可以进一步推动科学知识的研究机遇，使科学目标选择成为系统且基于证据的步骤。</p>\n<p><b>核心亮点：</b>1. 开发了AI Science Navigator，分析了24个领域的24,349条问题记录，识别出5,261条满足AI准备标准且AI进展有限的记录。2. 发现当考虑所有科学方法时，47.2%的此类记录显示出实质性进展，且大多数文献支持的AI提案针对特定科学子目标。3. 工具收集的任务特定证据提高了模型生成研究计划的评分，且基于其候选列表的4个问题的研究取得了可衡量的性能提升。</p>\n<p><b>分析与局限：</b>摘要表明该工具能够系统性地从文献中挖掘AI应用潜力，并通过实证数据证明了其在提升研究计划质量和实际性能方面的有效性。局限性方面，摘要未提供关于AI Science Navigator具体算法架构及文献解析准确率的详细数据。</p>\n<p><b>领域归类：</b>人工智能应用/科学发现/文献分析</p>\n<hr>\n\n<h3>11. Connecting the Dots: Turning Video Collections into Illustrated Learning Reports（连接点滴：将视频集合转化为图文并茂的学习报告）</h3>\n<p><b>社区热度：</b> 👍 5 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.21700\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.21700\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect dispersed knowledge. Generating such reports presents two challenges: organizing this dispersed knowledge and recovering fine-grained visual evidence, such as boardwork and example explanations. To address these challenges, we introduce Educational Video Agent (EVA), a multimodal deep research framework with two complementary agents. The Memorizer dynamically synthesizes concepts, derivations, and examples scattered across videos into a source-linked hierarchy that serves as both a knowledge memory and an evolving report outline. Guided by this memory, the Researcher generates the report while selectively revisiting original video segments and frames to recover fine-grained visual evidence missing from the memory. To evaluate this task, we introduce Video2ReportBench, comprising 240 educational video collections with independently constructed, source-localized knowledge references and exam questions. On Video2ReportBench, EVA achieves 100.0%, 90.9%, and 73.1% overall preference over adapted STORM, AutoSurvey, and WebWeaver, respectively. Shared memory boosts knowledge coverage by +6.18 percentage points, and up to +10.36 pp on highly complementary collections, while transferring across writer models. Just-intime source inspection and visual presentation earn 64.6% and 93.9% preference over their respective ablations. Across 14 model readers, reports generated with memory improve average exam accuracy by 7.14 percentage points over reports generated without memory.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>视频理解系统回答关于单个视频的问题并在大型集合中检索证据。从教育集合中学习需要连贯的、图文并茂的资源来连接分散的知识。生成此类报告面临两个挑战：组织这些分散的知识以及恢复细粒度的视觉证据，例如板书和示例解释。为了应对这些挑战，我们引入了教育视频代理（EVA），这是一个具有两个互补代理的多模态深度研究框架。记忆器（Memorizer）动态合成散布在视频中的概念、推导和示例，形成一个与来源链接的层次结构，该结构既作为知识记忆，又作为不断发展的报告大纲。在该记忆的引导下，研究员（Researcher）生成报告，同时选择性地重新访问原始视频片段和帧，以恢复记忆中缺失的细粒度视觉证据。为了评估这项任务，我们引入了 Video2ReportBench，包含 240 个教育视频集合，具有独立构建的、来源定位的知识参考和考试问题。在 Video2ReportBench 上，EVA 分别实现了比改编的 STORM、AutoSurvey 和 WebWeaver 高 100.0%、90.9% 和 73.1% 的整体偏好。共享记忆将知识覆盖率提高了 +6.18 个百分点，在高度互补的集合中最高提高了 +10.36 个百分点，同时跨编写器模型进行迁移。即时来源检查和视觉呈现分别获得了比其各自消融实验高 64.6% 和 93.9% 的偏好。在 14 个模型阅读器中，使用记忆生成的报告比不使用记忆生成的报告将平均考试准确率提高了 7.14 个百分点。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>从教育视频集合中生成连贯且图文并茂的学习报告，以组织和连接分散的知识，并恢复细粒度的视觉证据。</p>\n<p><b>核心亮点：</b>提出了包含记忆器和研究员两个互补代理的多模态深度研究框架EVA；引入了Video2ReportBench评估基准；共享记忆和即时来源检查显著提升了知识覆盖率和报告质量；生成的报告有效提高了下游模型阅读器的考试准确率。</p>\n<p><b>分析与局限：</b>摘要表明EVA通过双代理架构有效解决了知识组织和细粒度视觉证据恢复的问题，并在自定义基准上取得了显著优于基线的性能。局限性方面，摘要未提供关于计算成本、处理超长视频集合的扩展性限制或生成报告可能存在的幻觉等局限性的描述。</p>\n<p><b>领域归类：</b>计算机视觉与多模态学习 / 视频理解与生成</p>\n<hr>\n\n<h3>12. Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video（Anneal：从单一世界模型提取第一人称视频中的手部姿态、相机轨迹与动作语言）</h3>\n<p><b>社区热度：</b> 👍 5 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24835\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24835\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>从人类第一人称视频中扩展灵巧机器人操作需要将原始 RGB 记录转换为帧对齐的监督信号：双手和头部相机的度量 3D 姿态，以及同一时间轴上的每只手动作语言。现有多模型管道链接独立的检测器、SLAM、深度估计器和 VLM，这些会加剧遮挡丢失、尺度漂移和跨模态去同步。我们提出了 Anneal，这是一个统一的第一人称视频标注器，通过对单个冻结的 Cosmos 3 Transformer 混合（MoT）世界模型进行参数高效适应构建，以在单目和同步立体 RGB 流中同时预测动作语言、双手 3D 手部姿态和度量头部相机轨迹。每次处理一个视频片段，通过确定性的单次前向动作读取，将 15.2B 骨干网络摊销至单 GPU 上每 16 秒片段 6.7 秒，同时双向时间上下文和预训练的世界先验在无需任何手部检测器的情况下提供针对遮挡的隐式填充。生成塔在相机内参条件下回归连续的 3D 手部骨架和度量相机运动；理解塔发出与双槽每只手时间轴交错的未计时宏观活动。在 ARCTIC、HOT3D 和 EgoStandard 上，Anneal 实现了 1.000 / 0.992 / 1.000 的手部帧准确率，15.33 / 15.22 / 9.19 毫米的惩罚 3D 姿态误差（MP-p），以及原生度量相机轨迹（0.941 / 0.987 弧长比；使用轻量级 KLT 光束平差法实现 14.4 和 13.3 毫米平移 RPE）。我们引入了 AnnealBench（49 个第一人称操作片段），Anneal 的总体得分为 69.33（比未适应的 Cosmos 3 高 7.47，与 GPT-6.3 Astra 的 72.39 相当，最高转换精度为 0.820）。将训练数据扩展至 20,000 小时，在对数线性无饱和的情况下，将手腕误差降低了 61%（从 57.9 降至 22.5 毫米），手指误差降低了 48%（从 12.7 降至 6.6 毫米）。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>从人类第一人称（Egocentric）视频中提取帧对齐的监督信号，包括双手和头部相机的度量3D姿态以及每只手的动作语言，以支持灵巧机器人操作。</p>\n<p><b>核心亮点：</b>提出了统一的第一人称视频标注器Anneal，基于单一冻结的世界模型同时预测动作语言、3D手部姿态和相机轨迹；无需手部检测器即可通过隐式填充处理遮挡；在多个基准上取得高精度，且训练数据扩展至2万小时仍呈现对数线性的误差下降且无饱和。</p>\n<p><b>分析与局限：</b>摘要表明Anneal通过统一模型解决了多模型管道带来的误差累积和同步问题，并在效率和精度上表现优异，数据扩展展现出良好的Scaling law特性。局限性方面，摘要未提供关于复杂光照、极端视角变化下的鲁棒性分析，也未提及在真实机器人闭环控制中的具体延迟或失败案例。</p>\n<p><b>领域归类：</b>计算机视觉与机器人学习 / 第一人称视频理解与3D姿态估计</p>\n<hr>\n\n<h3>13. From States to Transitions: Revisiting Representation Alignment in World-Action Models（从状态到转换：重新审视世界-动作模型中的表示对齐）</h3>\n<p><b>社区热度：</b> 👍 3 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24271\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24271\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment. DRAWAM uses learnable action queries to predict latent action targets provided by a pretrained Unified Latent Action Model (UniLAM). UniLAM integrates semantic and geometric transitions into a single latent action space for alignment, providing the policy with comprehensive and robust dynamic guidance. Experiments show that DRAWAM achieves strong in-distribution performance on the standard LIBERO benchmark and robust zero-shot OOD generalization on LIBERO-Plus and real-world robot deployments. In particular, DRAWAM attains an 83.7% average success rate on LIBERO-Plus, improving over the Fast-WAM-Joint baseline by 9.7%. Code will be released.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>世界-动作模型（WAMs）将预训练的视频生成器应用于机器人操作，但像素级的未来预测将动作引起的视觉变化与动作无关的场景外观纠缠在一起，使得控制在视觉分布偏移下变得脆弱。将策略与未来的静态表示（如语义或几何特征）对齐提供了一种替代的监督来源，但这些表示可能仍然保留无关的背景信息。我们提出了 DRAWAM，它通过动态表示对齐将物理动态与视觉外观解耦。DRAWAM 使用可学习的动作查询来预测由预训练的统一潜在动作模型（UniLAM）提供的潜在动作目标。UniLAM 将语义和几何转换整合到一个单一的潜在动作空间中进行对齐，为策略提供全面且稳健的动态指导。实验表明，DRAWAM 在标准 LIBERO 基准上实现了强大的分布内性能，并在 LIBERO-Plus 和真实世界机器人部署中实现了稳健的零样本 OOD 泛化。特别是，DRAWAM 在 LIBERO-Plus 上获得了 83.7% 的平均成功率，比 Fast-WAM-Joint 基线提高了 9.7%。代码将被发布。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>解决世界-动作模型（WAMs）在机器人操作中因像素级预测纠缠动作相关变化与无关背景而导致在视觉分布偏移下控制脆弱的问题。</p>\n<p><b>核心亮点：</b>提出DRAWAM方法，通过动态表示对齐将物理动态与视觉外观解耦；利用UniLAM将语义和几何转换整合到单一潜在动作空间；在LIBERO-Plus上实现83.7%的平均成功率，比基线提升9.7%，并展现出良好的零样本OOD泛化能力和真实机器人部署效果。</p>\n<p><b>分析与局限：</b>摘要指出DRAWAM通过解耦物理动态和视觉外观，有效提升了模型在视觉分布偏移下的鲁棒性和零样本泛化能力。局限性方面，摘要未提供关于计算开销、UniLAM预训练的数据需求、以及在更复杂或更多样化的真实世界场景中的具体失败模式分析。</p>\n<p><b>领域归类：</b>机器人学习 / 视觉表征学习与策略对齐</p>\n<hr>\n\n<h3>14. Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything（无限 SVG 作品：追踪开启 - 将视觉世界投影为 SVG-Anything）</h3>\n<p><b>社区热度：</b> 👍 3 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24780\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24780\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>我们引入了 Unlimited SVG，这是一个具有 0.5B 活跃参数的 3B 专家混合（MoE）模型，可将复杂的视觉世界投影为结构化的 SVG 表示。为了实现这一目标，我们的方法提供了两个核心能力：细粒度的视觉感知和显式的视觉逻辑。通过细粒度的视觉感知，Unlimited SVG 即使在拥挤的场景中也能准确定位视觉元素，捕获画布上的形状、颜色、文本和细线。在这种感知的基础上，显式的视觉逻辑将视觉元素组织成可解释的图形基元和组合层，使其属性和空间关系变得显式。为了开发这些能力，我们采用了一个质量引导的递归改进框架，该框架结合了基于渲染的验证、正负反馈学习和强化学习。我们进一步引入了 Unlimited SVG Bench，涵盖 15 个视觉类别的 500 张图像，包含 22,796 个细粒度评估问题。Unlimited SVG 获得了 68.6 的总分，超过了 Claude Opus 5.5（46.6）和 Qwen4 Max（45.8），仅次于 GPT-6.2 Astra（77.7）和 Gemini 4 Carbon（76.4）。项目页面位于~https://unlimited-svg.github.io。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>将复杂的视觉世界（图像）投影并转换为结构化的、可解释的SVG（可缩放矢量图形）表示，实现细粒度视觉元素定位与显式视觉逻辑组织。</p>\n<p><b>核心亮点：</b>提出了3B参数（0.5B活跃）的MoE模型Unlimited SVG；具备细粒度视觉感知和显式视觉逻辑能力；采用结合渲染验证、正负反馈和强化学习的质量引导递归改进框架；在Unlimited SVG Bench上得分68.6，优于多个大型闭源模型。</p>\n<p><b>分析与局限：</b>摘要表明Unlimited SVG在将图像转换为结构化SVG方面表现出色，通过递归改进框架有效提升了生成质量，并在自定义基准上超越了多个主流大模型。局限性方面，摘要未提供关于生成极复杂场景时的计算时间、SVG代码的冗余度、以及在动态视频或3D场景上的扩展能力。</p>\n<p><b>领域归类：</b>计算机视觉与多模态生成 / 图像到矢量图转换</p>\n<hr>\n\n<h3>15. I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens（I-WAM：利用监督交互标记从人类视频中进行数据高效的上下文学习）</h3>\n<p><b>社区热度：</b> 👍 3 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.21000\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.21000\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the interaction region (hand and object locations and appearances), interaction state (binary hand opening), and interaction relation (pairwise relative positions and their temporal changes). Each token group is trained with a dedicated auxiliary head using labels generated automatically from paired recordings, requiring no manual annotation. Conditioned on these global tokens together with progress-aligned local demonstration frames, the world model predicts robot dynamics and decodes closed-loop actions. To encourage reliance on cross-embodiment prompts, we use a progressive training schedule that transitions from robot to human prompts, masks the demonstrator&#x27;s hand, up-weights contact regions, and swaps demonstrations across target locations, so deployment requires only a single human RGB video. Main training uses approximately 4.4K paired human-robot videos with no extra robot trajectories. After shared platform-specific post-training, I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos; removing interaction supervision lowers success by 18.4 points, with larger drops as paired data shrinks. On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>上下文机器人模仿要求策略在其自身工作空间内执行单个人类视频中展示的操作任务，而无需在测试时更新权重。当前的世界动作模型直接以原始人类视频为条件，并仅通过未来帧和动作损失间接推断演示的交互，这迫使它们依赖大型机器人预训练语料库和广泛的人机配对数据集。我们引入了 I-WAM，这是一种显式监督这些交互的世界动作模型。给定人类演示，I-WAM 提取涵盖交互区域（手和物体的位置及外观）、交互状态（二元的手部张开）和交互关系（成对相对位置及其时间变化）的结构化标记。每个标记组都使用从配对记录中自动生成的标签通过专用的辅助头进行训练，无需手动注释。以这些全局标记以及与进度对齐的局部演示帧为条件，世界模型预测机器人动态并解码闭环动作。为了鼓励对跨具身提示的依赖，我们使用渐进式训练计划，从机器人提示过渡到人类提示，掩蔽演示者的手，对接触区域进行加权，并在目标位置之间交换演示，因此部署只需要单个人类 RGB 视频。主训练使用大约 4.4K 个配对的人机视频，没有额外的机器人轨迹。在共享的特定平台后训练之后，I-WAM 在由记录的人类视频提示的未见过的 RoboTwin 2.0 任务上实现了 51.7% 的成功率；移除交互监督会使成功率降低 18.4 个百分点，并且随着配对数据的减少，下降幅度更大。在物理机器人上，I-WAM 在 10 个未见过的操作任务中达到了 57.4% 的平均成功率。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>实现上下文机器人模仿，即在不更新测试时权重的情况下，仅根据单个人类视频在机器人自身工作空间内执行操作任务。</p>\n<p><b>核心亮点：</b>提出I-WAM模型，通过提取和显式监督结构化交互标记（区域、状态、关系）来推断人类演示交互；采用渐进式训练计划鼓励跨具身提示依赖；仅需约4.4K配对视频且无额外机器人轨迹即可训练；在仿真和真实机器人任务中均取得较高成功率，且消融实验证明了交互监督的有效性。</p>\n<p><b>分析与局限：</b>摘要表明I-WAM通过显式监督交互标记和渐进式训练策略，大幅降低了对大规模人机配对数据的依赖，实现了数据高效的上下文模仿学习。局限性方面，摘要未提供关于处理复杂多物体交互、长时序任务的能力，也未提及在真实环境中应对光照变化或相机视角偏移时的鲁棒性分析。</p>\n<p><b>领域归类：</b>机器人学习 / 模仿学习与上下文学习</p>\n<hr>\n\n<h3>16. AstroWM: Recursive World Modeling for Astronomical Transient Forecasting（AstroWM：用于天文瞬变源预测的递归世界模型）</h3>\n<p><b>社区热度：</b> 👍 2 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24370\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24370\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within this loop, we introduce two self-consistency principles: next-hop prediction aligns the predicted state with the next observation-updated state, while multi-hop invariance encourages direct and composed forecasts from the same initial state to agree at the same future time. To evaluate transient forecasting, we establish a benchmark using data from the Zwicky Transient Facility. Across four benchmark tasks, AstroWM achieves superior performance in comparisons involving 21 baselines. Further evaluation shows more stable and consistent latent evolution as the prediction interval increases.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>我们提出了AstroWM，一个用于瞬变源预测的天文世界模型。我们构建了一个以经过时间（何时观测）和观测配置（如何测量）为条件的递归更新-预测循环。为了在观测历史增长时维持该循环，我们不断重新配置一个可更新的、有界的记忆层。该记忆在两个时间尺度上运行：短期缓冲保留最近的内容，而长期整合保留过去的摘要。重新配置的记忆为后续预测纠正预测状态。为了在该循环内显式正则化潜在动态，我们引入了两个自洽原则：下一步预测将预测状态与下一次观测更新的状态对齐，而多步不变性鼓励从同一初始状态出发的直接预测和组合预测在同一未来时间达成一致。为了评估瞬变源预测，我们使用兹威基瞬变设施的数据建立了一个基准。在四个基准任务中，AstroWM在涉及21个基线的比较中取得了卓越的性能。进一步评估表明，随着预测区间的增加，潜在演化更加稳定和一致。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>天文瞬变源预测</p>\n<p><b>核心亮点：</b>提出AstroWM天文世界模型，构建基于时间和观测配置条件的递归更新-预测循环；设计双时间尺度（短期缓冲和长期整合）的可更新有界记忆层；引入下一步预测对齐和多步不变性两个自洽原则正则化潜在动态；在兹威基瞬变设施数据基准上超越21个基线，且预测区间增加时潜在演化更稳定。</p>\n<p><b>分析与局限：</b>摘要提出了一种用于天文瞬变源预测的递归世界模型，通过双时间尺度记忆和自洽原则解决长序列观测问题。局限性：摘要未提供关于模型计算复杂度、具体预测误差指标数值、以及在不同天文观测设备或极端噪声条件下的泛化能力等细节。</p>\n<p><b>领域归类：</b>天文学与机器学习交叉</p>\n<hr>\n\n<h3>17. Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory（循环Delta N-gram：将背诵作为前向写入N-gram记忆的地址）</h3>\n<p><b>社区热度：</b> 👍 2 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24932\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24932\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout restates supporting facts; each generated token forms the next 1-3-gram address before decoder layer 2, pulling stored continuations into the residual stream. We formalize the discounted least-squares write family, the budget&#x27;s cross-row competition Jacobian, Bucket-Delta as bucket-local linear delta-attention, and a frozen expert-code fallback via binary cosine equivalence and a bivariate-normal surrogate. On frozen Qwen3-8B across 3,095 unseen questions, Mean-Slot answers 499/1,307 memory questions vs. 21 closed-book and 916 full-context (53.4% of full-context memory gain), outperforming direct readout by 17.5 pp and full context on two-hop bAbI QA2 (66.7% vs. 40.0%), with unwritten-text drift within check lines overall (0.0037 nats/token, 2.16% flips). Frozen-checkpoint diagnostics reveal a single-write vs. 16-round overwrite trade-off (Bucket-Delta 95.8% vs. Mean-Slot 25.0%) and isolate the three-condition failure boundary on natural text (HotpotQA, LoCoMo, 35,000-write chain). On Qwen3.8-Flash-Next&#x27;s native table, the loop lifts memory answers from 38 closed-book to 135/1,307 (9.1% of the 1,065 net full-context gain from 38 to 1,103), with weaker 2%-step writes, above-line drift (0.0211 / 5.89%), and replicated HotpotQA derailment (38 -&gt; 29/97).</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>Delta N-gram（arXiv:2610.31125）表明，语言模型可以仅通过前向传递将新事实写入稀疏N-gram表中，同时保持主干权重冻结；其挑战在于在不重复写入时措辞的情况下将事实读回。我们通过使用自回归生成作为记忆地址来闭合循环。在循环Delta N-gram中，冻结的主干将证据编码为128个token的块，并在频率缩放的径向上限和具有预算B的可微频率定价二次规划下，将有界向量写入归一化的1-3-gram行中。在提问时，在上下文中没有证据的情况下，先背诵后回答的读出方式会重述支持事实；每个生成的token在解码器第2层之前形成下一个1-3-gram地址，将存储的延续拉入残差流中。我们形式化了折扣最小二乘写入族、预算的跨行竞争雅可比矩阵、Bucket-Delta作为桶局部线性delta-注意力，以及通过二元余弦等价和二元正态替代的冻结专家代码回退。在冻结的Qwen3-8B上跨越3,095个未见问题，Mean-Slot回答了1,307个记忆问题中的499个，而闭卷为21个，全上下文为916个（全上下文记忆增益的53.4%），在直接读出上高出17.5个百分点，并在两跳bAbI QA2上优于全上下文（66.7%对40.0%），总体未写入文本漂移在检查线内（0.0037 nats/token，2.16%翻转）。冻结检查点诊断揭示了单次写入与16轮覆盖之间的权衡（Bucket-Delta 95.8%对Mean-Slot 25.0%），并隔离了自然文本上的三条件失败边界（HotpotQA，LoCoMo，35,000次写入链）。在Qwen3.8-Flash-Next的原生表上，循环将记忆答案从闭卷的38个提升到1,307个中的135个（从38到1,103的1,065个净全上下文增益的9.1%），具有较弱的2%步长写入、线以上漂移（0.0211 / 5.89%），以及复现的HotpotQA脱轨（38 -&gt; 29/97）。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>冻结权重下的语言模型知识更新与记忆检索</p>\n<p><b>核心亮点：</b>提出Looped Delta N-gram，利用自回归生成作为记忆地址，在冻结主干权重下实现事实的写入与读取；设计了128-token块编码、频率缩放径向上限及可微频率定价二次规划等写入机制；引入先背诵后回答的读出机制，通过生成token构建N-gram地址提取记忆；在Qwen3-8B等模型上显著提升记忆问答准确率，并形式化了多种写入与注意力机制。</p>\n<p><b>分析与局限：</b>摘要提出了一种在冻结语言模型中通过自回归生成地址来读写N-gram记忆的方法，解决了不重复写入措辞读取事实的难题。局限性：摘要未提供该方法的推理延迟和内存占用具体数值，且在自然文本长链写入（如35,000次写入链）和特定数据集（HotpotQA）上存在失败边界和脱轨现象，表明其在极长上下文或复杂多跳推理中的鲁棒性表现摘要未提供。</p>\n<p><b>领域归类：</b>自然语言处理与大语言模型</p>\n<hr>\n\n<h3>18. UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body（UniBody：一个解码器足以实现SAM 3D Body的无标签加速）</h3>\n<p><b>社区热度：</b> 👍 1 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.24195\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.24195\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We present UniBody, a unified, single-decoder design that discards the separate hand decoder and heuristic fusion, feeding tokens from one body crop and two low-resolution hand crops directly into the body decoder. UniBody is distilled from Fast SAM~3D~Body on unlabeled images and reads around a third of the vision tokens, while outperforming or matching its teacher within a small pre-defined margin on all metrics and benchmarks. We demonstrate that single-decoder unification enables aggressive token reductions: UniBody runs 1.8times faster than Fast SAM~3D~Body for one person and 3.1times for 16 (8.9times and 7.5times faster than SAM~3D~Body). It also needs 2.3times less GPU energy per frame than its teacher for one person and 3.3times for 16, exceeding the corresponding speedups, and it processes four people for about the energy that its teacher spends on one. No baseline we evaluate is both more energy-efficient and more accurate.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>全身3D人体网格恢复流程（如SAM 3D Body）为从单张图像进行精确3D重建树立了强大的标准。其加速版本旨在不牺牲准确性的情况下加快这一重建过程。然而，它们在架构上仍然存在瓶颈：通过解耦身体和手部估计，这些方法对每个人编码两个高分辨率手部裁剪，分别对它们进行解码，然后通过启发式函数组合它们的输出。这种每个人的分支不仅限制了吞吐量，还限制了向多人场景的扩展。我们提出了UniBody，一种统一的单解码器设计，它丢弃了单独的手部解码器和启发式融合，将一个身体裁剪和两个低分辨率手部裁剪的token直接输入到身体解码器中。UniBody在无标签图像上从Fast SAM 3D Body蒸馏而来，读取大约三分之一的视觉token，同时在所有指标和基准测试中优于或匹配其教师模型（在小的预定义边际内）。我们证明单解码器统一能够实现激进的token减少：对于一个人，UniBody的运行速度比Fast SAM 3D Body快1.8倍，对于16个人快3.1倍（比SAM 3D Body分别快8.9倍和7.5倍）。对于一个人，它每帧需要的GPU能量也比其教师模型少2.3倍，对于16个人少3.3倍，超过了相应的加速比，并且它处理四个人所需的能量大约是其教师模型处理一个人所需的能量。我们评估的基线中没有一个在能量效率更高且更准确。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>全身3D人体网格恢复与重建加速</p>\n<p><b>核心亮点：</b>提出UniBody统一单解码器设计，摒弃独立手部解码器和启发式融合，直接将身体和低分辨率手部token输入身体解码器；通过无标签图像蒸馏自Fast SAM 3D Body，仅读取约三分之一视觉token即达到或超越教师模型性能；实现显著加速与能效提升，单人场景比Fast SAM 3D Body快1.8倍、能耗降低2.3倍，16人场景快3.1倍、能耗降低3.3倍。</p>\n<p><b>分析与局限：</b>摘要提出了一种通过单解码器统一架构来加速3D人体网格恢复的方法，有效解决了传统方法中身体与手部分支解码带来的架构瓶颈。局限性：摘要未提供具体的重建精度指标数值、模型参数量对比，以及在极端遮挡、复杂背景或不同视角下的鲁棒性表现，也未说明低分辨率手部裁剪在极小手部目标时的性能衰减情况。</p>\n<p><b>领域归类：</b>计算机视觉与3D人体重建</p>\n<hr>\n\n<h3>19. Poisson-Kernel Attention Initialization for Sparse MoE Pretraining（用于稀疏MoE预训练的泊松核注意力初始化）</h3>\n<p><b>社区热度：</b> 👍 1 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.12933\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.12933\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE&#x27;s frequency hierarchy into local-to-global lookback windows across heads, and rescales each head&#x27;s output projection to match the initial variance of uniform attention. On a 5B-parameter MoE activating 8 of 512 routed experts per token, our initialization reaches the 20k-step validation loss of standard, local-convolution, and auxiliary-loss baselines using 39%, 26%, and 18% fewer tokens, respectively. It also activates attention across all layers and keeps shallow experts actively learning without altering the model architecture or training objective. This approach is motivated by our finding that in bias-free rotary attention, purely positional scoring starts at a zero-gradient saddle point that deeper layers escape first. Once deeper layers monopolize local context, earlier attention layers stay idle and pass only single-token inputs to shallow experts, starving them of learnable signal.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>稀疏混合专家（MoE）架构显著改善了语言模型的扩展性，但在AdamW下随着专家稀疏度的增加，观察到浅层中的路由专家在预训练早期停止更新并收缩。我们通过一种简单的、无超参数的基于泊松核的多尺度注意力初始化来解决这个问题。在给定标准旋转注意力的情况下，我们的方法通过RoPE的频率层次将旋转查询-键偏置初始化为跨头的局部到全局回溯窗口，并重新缩放每个头的输出投影以匹配均匀注意力的初始方差。在一个50亿参数、每个token激活512个路由专家中8个的MoE上，我们的初始化分别使用少39%、26%和18%的token，达到了标准、局部卷积和辅助损失基线的20k步验证损失。它还激活了所有层的注意力，并保持浅层专家积极学习，而无需改变模型架构或训练目标。这种方法的动机是我们的发现：在无偏置旋转注意力中，纯位置评分从零梯度鞍点开始，而更深的层首先逃离该点。一旦更深的层垄断了局部上下文，早期的注意力层就会保持空闲，并且仅将单token输入传递给浅层专家，使他们缺乏可学习的信号。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>稀疏混合专家语言模型预训练优化</p>\n<p><b>核心亮点：</b>发现MoE预训练中浅层路由专家因零梯度鞍点和深层垄断局部上下文而早期停止更新的问题；提出基于泊松核的无超参数多尺度注意力初始化方法，利用RoPE频率层次初始化查询-键偏置并重新缩放输出投影；在50亿参数MoE（512选8）上，显著减少达到基线验证损失所需的token数量（减少18%至39%），且无需修改模型架构或训练目标。</p>\n<p><b>分析与局限：</b>摘要提出了一种针对稀疏MoE预训练中浅层专家更新停滞问题的注意力初始化方法，通过多尺度泊松核初始化有效激活浅层专家学习。局限性：摘要未提供该方法在更大规模模型或不同稀疏度配置下的表现，未说明初始化方法对最终下游任务性能的具体影响数值，也未探讨其在非AdamW优化器或其他注意力机制下的适用性。</p>\n<p><b>领域归类：</b>自然语言处理与大语言模型预训练</p>\n<hr>\n\n<h3>20. CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights（CutTex：通过可学习切割和高度实现锐利的热核纹理）</h3>\n<p><b>社区热度：</b> 👍 0 Upvotes</p>\n<p><b>论文链接：</b> <a href=\"https://arxiv.org/abs/2612.07945\">arXiv 原文</a></p>\n<p><b>摘要来源：</b> <a href=\"https://huggingface.co/papers/2612.07945\">Hugging Face</a></p>\n<details><summary>查看原始摘要</summary><p>Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in [0,1]. To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels&#x27; color contributions, providing layer-like control without changing geometry. We adapt HKTex&#x27;s optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.</p></details>\n<p><b>中文摘要翻译（AI 翻译）：</b></p><p>热核纹理（HKTex）使用可学习的各向异性热核直接在表面上表示网格外观，避免了UV接缝和参数化失真。然而，它们大约椭圆形的足迹和逐渐衰减的响应会跨越锐利边界泄漏颜色，导致模糊和伪影。HKTex使用有符号颜色残差来补偿这种泄漏，但这样做会触发重叠核之间的补偿更新链，将错误传播到周围区域；钳制超出范围的RGB值进一步阻断了梯度。我们引入了CutTex，它为每个核学习一条切割线，以切除不需要的颜色影响并捕获文本、条形码和高对比度图形中的锐利过渡。CutTex不使用有符号颜色残差，而是混合在[0,1]范围内直接学习的RGB颜色。为了保留对这种混合的灵活控制，我们引入了可学习的虚拟高度：较高的核抑制较低核的颜色贡献，提供类似图层的控制而不改变几何。我们将HKTex的优化调整为增强核，并仅为使用它们的核存储切割参数，从而限制存储开销。实验表明，在具有锐利纹理边界的对象和一般纹理对象上，重建质量均得到改善。我们的代码可在 https://github.com/lhyfst/CutTex 公开获取。</p>\n<p><b>基于摘要的解读（AI 生成，未读取全文）：</b></p>\n<p><b>研究任务：</b>3D网格表面纹理表示与重建优化</p>\n<p><b>核心亮点：</b>针对HKTex在锐利边界处的颜色泄漏和伪影问题，提出CutTex方法；为每个热核学习切割线以切除不需要的颜色影响，直接混合[0,1]范围内的RGB颜色替代有符号残差；引入可学习虚拟高度实现类似图层的颜色抑制控制；优化存储机制仅为使用切割参数的核存储参数，在锐利边界和一般纹理对象上均提升了重建质量。</p>\n<p><b>分析与局限：</b>摘要提出了一种改进热核纹理的方法CutTex，通过可学习切割线和虚拟高度解决了颜色泄漏和伪影问题，实现了锐利边界的纹理重建。局限性：摘要未提供具体的重建质量评估指标数值，未说明切割线学习过程的收敛速度或计算开销，也未探讨该方法在极度复杂几何拓扑或动态变形网格上的适用性和表现。</p>\n<p><b>领域归类：</b>计算机图形学与3D视觉</p>\n<hr>\n</details>"
+}
